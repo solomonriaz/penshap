@@ -1,0 +1,8 @@
+docs/examples.json linguist-generated=true
+docs/**/model.json linguist-generated=true
+docs/model.json linguist-generated=true
+results/*.json linguist-generated=true
+results/training/*.json linguist-generated=true
+results/*.svg linguist-generated=true
+*.bin binary
+*.woff2 binary

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "penshap"
+version = "1.0.0"
+description = "Classify freehand sketches and explain each stroke with exact Shapley values"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "ruff>=0.11"]
+train = ["torch>=2.4,<3"]
+browser = ["playwright>=1.50"]
+
+[project.urls]
+Repository = "https://github.com/solomonriaz/penshap"
+Demo = "https://solomonriaz.github.io/penshap/"
+
+[project.scripts]
+penshap = "penshap.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["penshap"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"docs/weights.bin" = "penshap/_data/weights.bin"
+"docs/model.json" = "penshap/_data/model.json"
+"docs/examples.json" = "penshap/_data/examples.json"
+"docs/adapted/model.json" = "penshap/_data/adapted/model.json"
+"docs/adapted/weights.bin" = "penshap/_data/adapted/weights.bin"
+
+[tool.hatch.build.targets.sdist]
+include = ["/penshap", "/tests", "/docs", "/scripts", "/README.md", "/LICENSE", "/NOTICE.md", "/METHOD.md", "/CONTRIBUTING.md", "/results"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B"]

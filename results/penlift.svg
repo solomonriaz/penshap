@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 386" role="img" aria-labelledby="title desc">
+<title id="title">What changes when the model trains with extra pen lifts?</title>
+<desc id="desc">Accuracy gain over the matched control with 95% paired bootstrap intervals. Clock based on Google Quick, Draw! sketch 5800974000062464, CC BY 4.0. Rings mark added pen lifts.</desc>
+<rect width="1120" height="386" fill="#f8f8f4" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="17" y="17" width="280" height="352" rx="15" fill="white" stroke="#deded8"/>
+<text x="157" y="57" font-size="21" fill="#202332" text-anchor="middle" font-weight="700">Same clock, more lifts</text>
+<g transform="translate(59 84) scale(.77)" fill="none" stroke="#294fe0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M244 0L197 6L171 14L127 32L85 57L50 88L15 133L4 162L0 184L2 203L19 226L34 235L78 243L104 242L136 236L179 213L221 170L244 126L252 100L255 74L252 21"/>
+<path d="M151 47L123 121L152 122L177 127"/>
+<path d="M181 25L181 25"/>
+<path d="M206 43L206 43"/>
+<path d="M230 67L230 67"/>
+<path d="M225 97L225 98"/>
+<path d="M228 125L226 129"/>
+<path d="M202 166L200 171"/>
+<path d="M176 191L172 195"/>
+<path d="M131 210L127 213"/>
+<path d="M81 213L81 213"/>
+<path d="M50 170L50 170"/>
+<path d="M77 106L77 106"/>
+<circle cx="23.256" cy="228.553" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="127.354" cy="109.492" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="225.000" cy="97.500" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="227.000" cy="127.000" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="201.000" cy="168.500" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="174.000" cy="193.000" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+<circle cx="129.000" cy="211.500" r="6.5" stroke="#e45728" stroke-width="4" fill="white"/>
+</g>
+<text x="157" y="317" font-size="19" fill="#202332" text-anchor="middle" font-weight="600">13 strokes → 20 strokes</text>
+<text x="157" y="343" font-size="16" fill="#565c70" text-anchor="middle" font-weight="400">Rings mark new pen lifts</text>
+<text x="338" y="58" font-size="26" fill="#202332" text-anchor="start" font-weight="700">Accuracy gain over matched control</text>
+<text x="338" y="89" font-size="18" fill="#565c70" text-anchor="start" font-weight="400">16,000 new drawings   ·   Percentage points with 95% paired intervals</text>
+<path d="M585 117V311" stroke="#9497a7" stroke-width="1.5"/>
+<text x="585" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">0</text>
+<path d="M667 117V311" stroke="#dedfdc" stroke-width="1.5"/>
+<text x="667" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">+2</text>
+<path d="M749 117V311" stroke="#dedfdc" stroke-width="1.5"/>
+<text x="749" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">+4</text>
+<path d="M831 117V311" stroke="#dedfdc" stroke-width="1.5"/>
+<text x="831" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">+6</text>
+<path d="M913 117V311" stroke="#dedfdc" stroke-width="1.5"/>
+<text x="913" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">+8</text>
+<path d="M995 117V311" stroke="#dedfdc" stroke-width="1.5"/>
+<text x="995" y="344" font-size="17" fill="#565c70" text-anchor="middle" font-weight="400">+10</text>
+<text x="338" y="145" font-size="18" fill="#202332" text-anchor="start" font-weight="400">Original drawing</text>
+<path d="M574.231 139H592.181 M574.231 132v14 M592.181 132v14" fill="none" stroke="#565c70" stroke-width="3"/>
+<circle cx="583.462" cy="139" r="5.5" fill="#565c70"/>
+<text x="1081" y="145" font-size="19" fill="#565c70" text-anchor="end" font-weight="700">−0.04</text>
+<text x="338" y="195" font-size="18" fill="#202332" text-anchor="start" font-weight="400">Reverse paths</text>
+<path d="M687.244 189H715.175 M687.244 182v14 M715.175 182v14" fill="none" stroke="#294fe0" stroke-width="3"/>
+<circle cx="701.337" cy="189" r="5.5" fill="#294fe0"/>
+<text x="1081" y="195" font-size="19" fill="#294fe0" text-anchor="end" font-weight="700">+2.84</text>
+<text x="338" y="245" font-size="18" fill="#202332" text-anchor="start" font-weight="400">Split longest stroke</text>
+<path d="M696.725 239H724.919 M696.725 232v14 M724.919 232v14" fill="none" stroke="#294fe0" stroke-width="3"/>
+<circle cx="710.819" cy="239" r="5.5" fill="#294fe0"/>
+<text x="1081" y="245" font-size="19" fill="#294fe0" text-anchor="end" font-weight="700">+3.07</text>
+<text x="338" y="295" font-size="18" fill="#202332" text-anchor="start" font-weight="600">Split each stroke</text>
+<path d="M912.231 289H949.900 M912.231 282v14 M949.900 282v14" fill="none" stroke="#294fe0" stroke-width="3"/>
+<circle cx="931.194" cy="289" r="5.5" fill="#294fe0"/>
+<text x="1081" y="295" font-size="19" fill="#294fe0" text-anchor="end" font-weight="700">+8.44</text>
+</g></svg>

@@ -1,0 +1,50 @@
+{
+  "drawings": 32000,
+  "models": {
+    "original": {
+      "accuracy": 0.93703125,
+      "changed_class": 0.0,
+      "paired_change": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "longest": {
+      "accuracy": 0.88896875,
+      "changed_class": 0.09903125,
+      "paired_change": {
+        "mean": -0.0480625,
+        "ci95": [
+          -0.05090625,
+          -0.04524921875
+        ]
+      }
+    },
+    "all": {
+      "accuracy": 0.8100625,
+      "changed_class": 0.18921875,
+      "paired_change": {
+        "mean": -0.12696875,
+        "ci95": [
+          -0.13093828125,
+          -0.1226546875
+        ]
+      }
+    },
+    "reverse": {
+      "accuracy": 0.88440625,
+      "changed_class": 0.09896875,
+      "paired_change": {
+        "mean": -0.052625,
+        "ci95": [
+          -0.05546875,
+          -0.049686718750000004
+        ]
+      }
+    }
+  },
+  "weights": "79941a549b5083b6842e09fee2357814e6c467c8c91bddfe5829ca6125f614b8"
+}

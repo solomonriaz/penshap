@@ -1,0 +1,271 @@
+{
+  "test": 32000,
+  "unrecognized": 1834,
+  "model_sha256": "79941a549b5083b6842e09fee2357814e6c467c8c91bddfe5829ca6125f614b8",
+  "weights_bytes": 199936,
+  "temperature": 1.1683171652301279,
+  "deployed": {
+    "accuracy": 0.93703125,
+    "top3": 0.97921875,
+    "macro_f1": 0.9370720014615219,
+    "ece_15": 0.009485002750505334,
+    "nll": 0.23267302799588285,
+    "recognized": 0.9573029238215209,
+    "unrecognized": 0.6035986913849509
+  },
+  "before_temperature": {
+    "accuracy": 0.93703125,
+    "top3": 0.97921875,
+    "macro_f1": 0.9370720014615219,
+    "ece_15": 0.005779777485002439,
+    "nll": 0.23635694607293314,
+    "recognized": 0.9573029238215209,
+    "unrecognized": 0.6035986913849509
+  },
+  "models": {
+    "analytic": {
+      "selected_epoch": 24,
+      "parameters": 189536,
+      "accuracy": 0.93690625,
+      "top3": 0.9793125,
+      "macro_f1": 0.9369347109248374,
+      "ece_15": 0.005897011755050917,
+      "nll": 0.23612338667342964,
+      "recognized": 0.9571703242060599,
+      "unrecognized": 0.6035986913849509
+    },
+    "linear": {
+      "selected_epoch": 24,
+      "parameters": 183392,
+      "accuracy": 0.93471875,
+      "top3": 0.97946875,
+      "macro_f1": 0.9347610165823741,
+      "ece_15": 0.005098603813084622,
+      "nll": 0.2342627286561609,
+      "recognized": 0.9553139295896041,
+      "unrecognized": 0.5959651035986914
+    },
+    "nonlinear": {
+      "selected_epoch": 21,
+      "parameters": 288032,
+      "accuracy": 0.93515625,
+      "top3": 0.97909375,
+      "macro_f1": 0.9352312144041501,
+      "ece_15": 0.01658541107212268,
+      "nll": 0.24141802441701618,
+      "recognized": 0.9555128290127959,
+      "unrecognized": 0.6003271537622683
+    }
+  },
+  "analytic_minus_baseline": {
+    "linear": {
+      "mean": 0.0021875,
+      "ci95": [
+        0.0001875,
+        0.00415625
+      ]
+    },
+    "nonlinear": {
+      "mean": 0.00175,
+      "ci95": [
+        -0.00037578125,
+        0.00378125
+      ]
+    }
+  },
+  "quantized_prediction_agreement": 0.99765625,
+  "by_class": [
+    {
+      "class": "airplane",
+      "accuracy": 0.906,
+      "most_frequent_error": "bird",
+      "error_count": 22
+    },
+    {
+      "class": "apple",
+      "accuracy": 0.968,
+      "most_frequent_error": "moon",
+      "error_count": 5
+    },
+    {
+      "class": "banana",
+      "accuracy": 0.909,
+      "most_frequent_error": "moon",
+      "error_count": 49
+    },
+    {
+      "class": "bicycle",
+      "accuracy": 0.981,
+      "most_frequent_error": "car",
+      "error_count": 3
+    },
+    {
+      "class": "bird",
+      "accuracy": 0.859,
+      "most_frequent_error": "dog",
+      "error_count": 27
+    },
+    {
+      "class": "butterfly",
+      "accuracy": 0.951,
+      "most_frequent_error": "flower",
+      "error_count": 6
+    },
+    {
+      "class": "cactus",
+      "accuracy": 0.937,
+      "most_frequent_error": "star",
+      "error_count": 8
+    },
+    {
+      "class": "camera",
+      "accuracy": 0.977,
+      "most_frequent_error": "banana",
+      "error_count": 2
+    },
+    {
+      "class": "car",
+      "accuracy": 0.942,
+      "most_frequent_error": "cloud",
+      "error_count": 12
+    },
+    {
+      "class": "cat",
+      "accuracy": 0.871,
+      "most_frequent_error": "dog",
+      "error_count": 85
+    },
+    {
+      "class": "chair",
+      "accuracy": 0.949,
+      "most_frequent_error": "key",
+      "error_count": 5
+    },
+    {
+      "class": "clock",
+      "accuracy": 0.982,
+      "most_frequent_error": "apple",
+      "error_count": 6
+    },
+    {
+      "class": "cloud",
+      "accuracy": 0.946,
+      "most_frequent_error": "bird",
+      "error_count": 10
+    },
+    {
+      "class": "crown",
+      "accuracy": 0.958,
+      "most_frequent_error": "dog",
+      "error_count": 6
+    },
+    {
+      "class": "dog",
+      "accuracy": 0.825,
+      "most_frequent_error": "cat",
+      "error_count": 75
+    },
+    {
+      "class": "eye",
+      "accuracy": 0.968,
+      "most_frequent_error": "fish",
+      "error_count": 5
+    },
+    {
+      "class": "fish",
+      "accuracy": 0.94,
+      "most_frequent_error": "bird",
+      "error_count": 8
+    },
+    {
+      "class": "flower",
+      "accuracy": 0.956,
+      "most_frequent_error": "tree",
+      "error_count": 11
+    },
+    {
+      "class": "guitar",
+      "accuracy": 0.956,
+      "most_frequent_error": "key",
+      "error_count": 13
+    },
+    {
+      "class": "hat",
+      "accuracy": 0.932,
+      "most_frequent_error": "cloud",
+      "error_count": 10
+    },
+    {
+      "class": "house",
+      "accuracy": 0.964,
+      "most_frequent_error": "mushroom",
+      "error_count": 6
+    },
+    {
+      "class": "ice cream",
+      "accuracy": 0.957,
+      "most_frequent_error": "mushroom",
+      "error_count": 7
+    },
+    {
+      "class": "key",
+      "accuracy": 0.91,
+      "most_frequent_error": "dog",
+      "error_count": 12
+    },
+    {
+      "class": "light bulb",
+      "accuracy": 0.926,
+      "most_frequent_error": "mushroom",
+      "error_count": 13
+    },
+    {
+      "class": "moon",
+      "accuracy": 0.913,
+      "most_frequent_error": "banana",
+      "error_count": 30
+    },
+    {
+      "class": "mushroom",
+      "accuracy": 0.895,
+      "most_frequent_error": "umbrella",
+      "error_count": 31
+    },
+    {
+      "class": "pizza",
+      "accuracy": 0.956,
+      "most_frequent_error": "moon",
+      "error_count": 19
+    },
+    {
+      "class": "sailboat",
+      "accuracy": 0.968,
+      "most_frequent_error": "hat",
+      "error_count": 10
+    },
+    {
+      "class": "star",
+      "accuracy": 0.953,
+      "most_frequent_error": "airplane",
+      "error_count": 13
+    },
+    {
+      "class": "sun",
+      "accuracy": 0.968,
+      "most_frequent_error": "flower",
+      "error_count": 5
+    },
+    {
+      "class": "tree",
+      "accuracy": 0.924,
+      "most_frequent_error": "mushroom",
+      "error_count": 17
+    },
+    {
+      "class": "umbrella",
+      "accuracy": 0.938,
+      "most_frequent_error": "mushroom",
+      "error_count": 28
+    }
+  ]
+}

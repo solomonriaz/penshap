@@ -1,0 +1,26 @@
+{
+  "full_test": {
+    "sketches": 32000,
+    "max_abs_efficiency_error": 4.618527782440651e-14
+  },
+  "exhaustive": {
+    "drawings": 352,
+    "subsets": 262016,
+    "max_abs_error": 3.552713678800501e-15,
+    "sampling_mae_by_budget": {
+      "8": 0.19121669053029042,
+      "64": 0.06660722689127287
+    }
+  },
+  "deletion": {
+    "drawings": 26837,
+    "top_shapley_flip": 0.2654171479673585,
+    "random_flip": 0.09643847095707209,
+    "best_possible_flip": 0.27331668964489325,
+    "largest_drop_agreement": 0.8787494876476506,
+    "top_shapley_margin_drop": 4.642290677919002,
+    "random_margin_drop": 1.9889600114127821,
+    "best_possible_margin_drop": 4.724211676089812
+  },
+  "weights": "79941a549b5083b6842e09fee2357814e6c467c8c91bddfe5829ca6125f614b8"
+}

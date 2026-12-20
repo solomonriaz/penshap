@@ -1,0 +1,40 @@
+name: Verify
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install ".[test,train,browser]"
+      - name: Check the package and inference implementations
+        run: |
+          ruff check penshap tests scripts
+          ruff format --check penshap tests scripts
+          python -m pytest -q
+          node --test tests/*.test.mjs
+          (cd "$RUNNER_TEMP" && penshap --example cat && penshap --example clock --pen all --model adapted)
+      - name: Exercise the live interface on localhost
+        run: |
+          python -m playwright install --only-shell chromium
+          python -m scripts.check_site

@@ -1,0 +1,82 @@
+{
+  "unseen": 16000,
+  "ids_sha256": "2f28a43c5be007a290c014604a41fd9b85c02ea46222c04e063e9789868dc8f2",
+  "conditions": {
+    "original": {
+      "accuracy": {
+        "base": 0.935,
+        "control": 0.9314375,
+        "adapted": 0.9310625
+      },
+      "changed_class": {
+        "base": 0.0,
+        "control": 0.0,
+        "adapted": 0.0
+      },
+      "adapted_minus_control": {
+        "mean": -0.000375,
+        "ci95": [
+          -0.0026265625,
+          0.0017515624999999914
+        ]
+      }
+    },
+    "longest": {
+      "accuracy": {
+        "base": 0.886875,
+        "control": 0.8833125,
+        "adapted": 0.914
+      },
+      "changed_class": {
+        "base": 0.1014375,
+        "control": 0.1053125,
+        "adapted": 0.068875
+      },
+      "adapted_minus_control": {
+        "mean": 0.0306875,
+        "ci95": [
+          0.02725,
+          0.03412656249999999
+        ]
+      }
+    },
+    "all": {
+      "accuracy": {
+        "base": 0.812875,
+        "control": 0.8025625,
+        "adapted": 0.887
+      },
+      "changed_class": {
+        "base": 0.1860625,
+        "control": 0.196125,
+        "adapted": 0.1079375
+      },
+      "adapted_minus_control": {
+        "mean": 0.0844375,
+        "ci95": [
+          0.0798125,
+          0.089
+        ]
+      }
+    },
+    "reverse": {
+      "accuracy": {
+        "base": 0.881625,
+        "control": 0.87325,
+        "adapted": 0.901625
+      },
+      "changed_class": {
+        "base": 0.10275,
+        "control": 0.1106875,
+        "adapted": 0.0729375
+      },
+      "adapted_minus_control": {
+        "mean": 0.028375,
+        "ci95": [
+          0.0249375,
+          0.03175
+        ]
+      }
+    }
+  }
+}
